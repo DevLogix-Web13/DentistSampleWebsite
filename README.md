@@ -2,7 +2,7 @@
 
 ## Project info
 
-**URL**: https://lovable.dev/projects/c028c227-7322-4ebd-94cf-b4b8ae3ca705
+**URL**: https://github.com/DevLogix-Web13/DentistSampleWebsite.git
 
 
 
@@ -11,5 +11,6 @@
 - React
 - shadcn-ui
 - Tailwind CSS
+
 
 
