@@ -1,4 +1,4 @@
-# Welcome to DevLogix_Web13
+# Welcome to DevLogix_Web
 
 ## Project info
 
@@ -11,4 +11,5 @@
 - React
 - shadcn-ui
 - Tailwind CSS
+
 
